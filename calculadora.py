@@ -4,3 +4,5 @@ def somar(a, b): #def de definir
     def subtrair(a, b):
         return a - b
     
+    def multiplicar (a, b):
+        return a * b
