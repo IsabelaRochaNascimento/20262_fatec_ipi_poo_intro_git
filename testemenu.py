@@ -5,3 +5,4 @@ b = 3
 
 print (f'{a}  +  {b} = {menu.somar(a, b)}')
 print (f'{a}  -  {b} = {menu.subtrair(a, b)}')
+print (f'{a}  *  {b} = {menu.multiplicar(a, b)}')

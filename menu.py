@@ -16,5 +16,9 @@ def menu():
                 a = float(input("Digite o primeiro numero: "))
                 b = float(input("Digite o segundo numero: "))
                 print(subtrair(a, b))
+            case 3:
+                a = float(input("Digite o primeiro numero: "))
+                b = float(input("Digite o segundo numero: "))
+                print(multiplicar(a, b))
             case 0:
                 break
