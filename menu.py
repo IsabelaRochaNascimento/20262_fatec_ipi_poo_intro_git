@@ -20,5 +20,9 @@ def menu():
                 a = float(input("Digite o primeiro numero: "))
                 b = float(input("Digite o segundo numero: "))
                 print(multiplicar(a, b))
+            case 4:
+                a = float(input("Digite o primeiro numero: "))
+                b = float(input("Digite o segundo numero: "))
+                print(dividir(a, b))
             case 0:
                 break
