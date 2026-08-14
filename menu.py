@@ -8,5 +8,9 @@ def menu():
          opcao = int(input("Escolha uma opcao: "))
 
         match opcao:
+            case 1:
+                a = float(input("Digite o primeiro numero: "))
+                b = float(input("Digite o segundo numero: "))
+                print(somar(a, b))
             case 0:
                 break
