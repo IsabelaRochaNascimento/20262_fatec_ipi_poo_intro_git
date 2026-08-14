@@ -25,4 +25,5 @@ def menu():
                 b = float(input("Digite o segundo numero: "))
                 print(dividir(a, b))
             case 0:
-                break
+                break 
+menu()
